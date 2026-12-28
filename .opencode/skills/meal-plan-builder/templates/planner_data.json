@@ -1,0 +1,113 @@
+{
+  "title": "WEEKLY MEAL PLANNER",
+  "days": {
+    "Monday": {
+      "meals": [
+        {
+          "time": "06:30",
+          "name": "Breakfast",
+          "composition": "Composition as per plan."
+        },
+        {
+          "time": "13:00",
+          "name": "Lunch",
+          "composition": "Type A vegetable + rice + protein + fruit."
+        }
+      ]
+    },
+    "Tuesday": {
+      "meals": [
+        {
+          "time": "06:30",
+          "name": "Breakfast",
+          "composition": "Composition as per plan."
+        },
+        {
+          "time": "13:00",
+          "name": "Lunch",
+          "composition": "Type A vegetable + rice + protein + fruit."
+        }
+      ]
+    },
+    "Wednesday": {
+      "meals": [
+        {
+          "time": "06:30",
+          "name": "Breakfast",
+          "composition": "Composition as per plan."
+        },
+        {
+          "time": "13:00",
+          "name": "Lunch",
+          "composition": "Type A vegetable + rice + protein + fruit."
+        }
+      ]
+    },
+    "Thursday": {
+      "meals": [
+        {
+          "time": "06:30",
+          "name": "Breakfast",
+          "composition": "Composition as per plan."
+        },
+        {
+          "time": "13:00",
+          "name": "Lunch",
+          "composition": "Type A vegetable + rice + protein + fruit."
+        }
+      ]
+    },
+    "Friday": {
+      "meals": [
+        {
+          "time": "06:30",
+          "name": "Breakfast",
+          "composition": "Composition as per plan."
+        },
+        {
+          "time": "13:00",
+          "name": "Lunch",
+          "composition": "Type A vegetable + rice + protein + fruit."
+        }
+      ]
+    },
+    "Saturday": {
+      "meals": [
+        {
+          "time": "06:30",
+          "name": "Breakfast",
+          "composition": "Composition as per plan."
+        },
+        {
+          "time": "13:00",
+          "name": "Lunch",
+          "composition": "Type A vegetable + rice + protein + fruit."
+        }
+      ]
+    },
+    "Sunday": {
+      "meals": [
+        {
+          "time": "06:30",
+          "name": "Breakfast",
+          "composition": "Composition as per plan."
+        },
+        {
+          "time": "13:00",
+          "name": "Lunch",
+          "composition": "Type A vegetable + rice + protein + fruit."
+        }
+      ]
+    }
+  },
+  "attention_page1": [
+    "LUNCH: keep \"one type A vegetable\"; options: [list extracted from the document].",
+    "DINNER: fillings/sides and amounts as per confirmed choices."
+  ],
+  "pre_workout": [
+    "Option 1 — fill in with documented text."
+  ],
+  "post_workout": [
+    "Partial options and unselected items must be identified."
+  ]
+}

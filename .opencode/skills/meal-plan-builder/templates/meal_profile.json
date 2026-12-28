@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.1",
+  "profile_name": "",
+  "last_updated": "",
+  "source_documents": [],
+  "restrictions": {
+    "allergies": [],
+    "intolerances": [],
+    "other_avoidances": [],
+    "notes": []
+  },
+  "meal_schedule": [],
+  "food_groups": {},
+  "meal_preferences": {},
+  "training": {
+    "training_days": [],
+    "training_times": [],
+    "pre_workout_choices": [],
+    "post_workout_choices": []
+  },
+  "weekly_preferences": {
+    "variety_notes": [],
+    "free_meals": {
+      "value": null,
+      "source": "unknown",
+      "notes": ""
+    }
+  },
+  "pending_questions": [],
+  "confirmed": false
+}
